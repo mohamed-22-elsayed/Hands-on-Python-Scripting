@@ -1,0 +1,7 @@
+1- do automation deom
+2- readfromexcel(path,cell,row)
+3- writetoexcel(path,cell,row,content)
+
+------------------
+module cyber eng need know 
+
